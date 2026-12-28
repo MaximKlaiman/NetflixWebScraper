@@ -1,11 +1,8 @@
-# config.py
-
 import os
 from dotenv import load_dotenv
 
 # Load variables from .env file
 load_dotenv()
-
 
 # Snowflake credentials (loaded from .env)
 SNOWFLAKE_USER = os.getenv("SNOWFLAKE_USER")
@@ -16,6 +13,7 @@ SNOWFLAKE_DATABASE = os.getenv("SNOWFLAKE_DATABASE")
 SNOWFLAKE_SCHEMA = os.getenv("SNOWFLAKE_SCHEMA")
 SNOWFLAKE_ROLE = os.getenv("SNOWFLAKE_ROLE")
 print("Loaded Snowflake user:", SNOWFLAKE_USER)
+
 # Tables
 CLEANED_URL_TABLE = "NETFLIX_CLEANED_URLS"
 ENRICHED_TABLE = "NETFLIX_URL_MAP"
@@ -25,9 +23,9 @@ LOG_TABLE = "SCRAPER_LOGS"
 # Batch and loop config
 MAX_BATCH_SIZE = 502
 RESTART_DRIVER_EVERY = 10
-SLEEP_BETWEEN_SCRAPES = (7, 12)   # seconds (min, max)
+SLEEP_BETWEEN_SCRAPES = (7, 12)  # seconds (min, max)
 SLEEP_EVERY_N_SCRAPES = 5
-SLEEP_COOLDOWN = (180, 300)       # seconds (3�5 mins)
+SLEEP_COOLDOWN = (180, 300)  # seconds (3-5 mins)
 
 # Logging
 LOG_FILE_PATH = "scraper.log"
