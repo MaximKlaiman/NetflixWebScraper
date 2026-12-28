@@ -1,5 +1,3 @@
-# logger.py
-
 import logging
 from logging.handlers import RotatingFileHandler
 from datetime import datetime
@@ -26,6 +24,7 @@ file_handler.setFormatter(console_format)
 logger.addHandler(console_handler)
 logger.addHandler(file_handler)
 
+
 def log_to_snowflake(level: str, message: str):
     try:
         conn = snowflake.connector.connect(
@@ -35,7 +34,7 @@ def log_to_snowflake(level: str, message: str):
             warehouse=config.SNOWFLAKE_WAREHOUSE,
             database=config.SNOWFLAKE_DATABASE,
             schema=config.SNOWFLAKE_SCHEMA,
-            role=config.SNOWFLAKE_ROLE
+            role=config.SNOWFLAKE_ROLE,
         )
         cur = conn.cursor()
         cur.execute(f"""
