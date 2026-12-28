@@ -35,3 +35,15 @@ page extraction, SQL execution, or actual database deduplication.
 Production execution remains unchanged. `Main.py` is still the original
 entry point and requires authorized Snowflake configuration and a local
 Netflix session. The offline example is separate and does not alter it.
+
+## Run unit tests
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+The unit tests use Python's standard library and replace the scraper's external
+browser, database, configuration, and logging dependencies. They exercise the
+real validation, parsing, and SQL-building helpers without network access,
+credentials, or third-party packages. They verify the SQL text and bound
+parameters, not live Snowflake behavior or Netflix page extraction.
