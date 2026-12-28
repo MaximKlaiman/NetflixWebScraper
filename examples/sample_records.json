@@ -1,0 +1,70 @@
+[
+  {
+    "label": "Complete movie",
+    "available": true,
+    "record": {
+      "URL": "https://example.invalid/title/movie-001",
+      "NAME_OF_SHOW": "The Paper Observatory",
+      "SEASON": null,
+      "EPISODE": null,
+      "EPISODE_NAME": null,
+      "RUN_TIME": "102m",
+      "GENRE": "Drama, Mystery",
+      "CAST": "Alex Example, Jordan Sample",
+      "AGE_RATING": "PG-13",
+      "YEAR_RELEASED": 2024,
+      "TYPE": "Movie"
+    }
+  },
+  {
+    "label": "Complete television episode",
+    "available": true,
+    "record": {
+      "URL": "https://example.invalid/title/episode-001",
+      "NAME_OF_SHOW": "Harbor Signals",
+      "SEASON": "Season 2",
+      "EPISODE": "3",
+      "EPISODE_NAME": "A New Frequency",
+      "RUN_TIME": "44m",
+      "GENRE": "Drama",
+      "CAST": "Casey Sample",
+      "AGE_RATING": "TV-14",
+      "YEAR_RELEASED": 2025,
+      "TYPE": "Show"
+    }
+  },
+  {
+    "label": "Incomplete television episode",
+    "available": true,
+    "record": {
+      "URL": "https://example.invalid/title/episode-002",
+      "NAME_OF_SHOW": "Harbor Signals",
+      "SEASON": "Season 2",
+      "EPISODE": "4",
+      "EPISODE_NAME": null,
+      "RUN_TIME": null,
+      "GENRE": "Drama",
+      "CAST": "Casey Sample",
+      "AGE_RATING": "TV-14",
+      "YEAR_RELEASED": 2025,
+      "TYPE": "Show"
+    }
+  },
+  {
+    "label": "Unavailable title",
+    "available": false,
+    "record": {
+      "URL": "https://example.invalid/title/movie-002",
+      "NAME_OF_SHOW": "The Quiet Station",
+      "SEASON": null,
+      "EPISODE": null,
+      "EPISODE_NAME": null,
+      "RUN_TIME": null,
+      "GENRE": "Science Fiction",
+      "CAST": "Taylor Example",
+      "AGE_RATING": null,
+      "YEAR_RELEASED": null,
+      "TYPE": "Movie"
+    }
+  }
+]
