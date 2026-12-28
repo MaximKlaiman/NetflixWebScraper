@@ -361,3 +361,14 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local credentials and authentication state
+.env
+.env.*
+!.env.example
+netflix_cookies.pkl
+
+# Local development artifacts
+.DS_Store
+.venv/
+venv/
