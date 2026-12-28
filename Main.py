@@ -9,7 +9,7 @@ from scraper import (
     setup_driver,
     load_cookies,
     connect_to_snowflake,
-    scrape_url
+    scrape_url,
 )
 from logger import logger, log_to_snowflake
 import config
@@ -17,6 +17,7 @@ import config
 # ------------------------------------------------------------
 # Sleep Prevention (Cross-platform)
 # ------------------------------------------------------------
+
 
 def prevent_sleep_mac():
     """Prevent Mac from sleeping using 'caffeinate'."""
@@ -27,6 +28,7 @@ def prevent_sleep_mac():
     except Exception as e:
         logger.warning(f"Failed to prevent sleep on macOS: {e}")
         return None
+
 
 def prevent_sleep_windows():
     """Keep screen awake on Windows during long-running script."""
@@ -39,6 +41,7 @@ def prevent_sleep_windows():
 # ------------------------------------------------------------
 # Load unscraped URLs from Snowflake
 # ------------------------------------------------------------
+
 
 def load_unscraped_urls(cur, limit=500):
     """Fetch unscraped Netflix watch URLs from cleaned table."""
@@ -53,6 +56,7 @@ def load_unscraped_urls(cur, limit=500):
 # ------------------------------------------------------------
 # Main Scraper Logic
 # ------------------------------------------------------------
+
 
 def main():
     logger.info("=== Netflix Scraper Started ===")
@@ -130,10 +134,6 @@ def main():
 # Entry point
 # ------------------------------------------------------------
 
+
 if __name__ == "__main__":
-    #Uncomment for initial manual login and cookie save
-    #driver = setup_driver()
-    #driver.get("https://www.netflix.com/login")
-    #time.sleep(40)
-    #pickle.dump(driver.get_cookies(), open("netflix_cookies.pkl", "wb"))
     main()
